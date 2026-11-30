@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Bản quyền của PHÁT - Đại Cẩm Nang SOP, Nấu Topping & HSD Ngô Gia</title>
+  <title>Bản quyền của PHÁT - Đại Cẩm Nang SOP & Thưởng Phạt Ngô Gia</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet">
@@ -49,13 +49,13 @@
 
     .container { padding: 10px; max-width: 500px; margin: 0 auto; }
 
-    /* THANH ĐIỀU HƯỚNG 4 PHÂN HỆ */
+    /* THANH CHUYỂN 5 PHÂN HỆ */
     .module-nav {
       display: flex; background: #e2e8f0; border-radius: 12px; padding: 3px; margin-bottom: 8px; gap: 2px;
     }
     .module-tab {
-      flex: 1; padding: 7px 2px; border: none; border-radius: 9px; font-size: 0.68rem; font-weight: 800;
-      color: #475569; background: transparent; cursor: pointer; text-align: center; display: flex; align-items: center; justify-content: center; gap: 3px; transition: 0.15s;
+      flex: 1; padding: 7px 1px; border: none; border-radius: 9px; font-size: 0.65rem; font-weight: 800;
+      color: #475569; background: transparent; cursor: pointer; text-align: center; display: flex; align-items: center; justify-content: center; gap: 2px; transition: 0.15s;
     }
     .module-tab.active { background: white; color: var(--primary); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
 
@@ -76,7 +76,7 @@
     .tool-btn.active-blind { background: #fef3c7; border-color: var(--warning); color: #b45309; }
     .tool-btn.active-cloze { background: #f3e8ff; border-color: var(--purple); color: #6b21a8; }
 
-    /* THANH THỐNG KÊ ĐỤC LỖ */
+    /* CLOZE BAR */
     .cloze-bar {
       display: none; background: #f5f3ff; border: 1px solid #ddd6fe; border-radius: 8px;
       padding: 6px 10px; margin-bottom: 8px; font-size: 0.75rem; font-weight: 800; color: #6b21a8;
@@ -123,7 +123,6 @@
       margin-bottom: 4px; display: flex; align-items: center; justify-content: space-between;
     }
 
-    /* BẢNG CHUẨN ĐIỆN THOẠI */
     .table-wrap { border-radius: 8px; border: 1px solid #e2e8f0; overflow: hidden; margin-bottom: 6px; }
     table { width: 100%; border-collapse: collapse; font-size: 0.78rem; text-align: center; }
     th { background: #f0f7ff; color: var(--primary-dark); padding: 6px 4px; border: 1px solid #e2e8f0; font-weight: 800; font-size: 0.72rem; }
@@ -158,7 +157,6 @@
     .cloze-input.correct { background: #dcfce7 !important; border-color: #10b981 !important; color: #065f46 !important; }
     .cloze-input.wrong { background: #fee2e2 !important; border-color: #ef4444 !important; color: #991b1b !important; }
 
-    /* KÉO THẢ QUY TRÌNH (PHA CHẾ) */
     .steps-container { display: flex; flex-direction: column; gap: 5px; margin-top: 4px; }
     .step-item {
       background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 8px; padding: 7px 8px;
@@ -182,7 +180,6 @@
     .seq-correct { background: #dcfce7; color: #065f46; border: 1px solid #a7f3d0; }
     .seq-scrambled { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
 
-    /* HỘP LƯU Ý & MẸO (CHỐNG LEAK ĐÁP ÁN) */
     .hint-container { margin-top: 8px; }
     .note-box {
       background: #fffbeb; border-left: 3px solid var(--warning); border-radius: 6px; padding: 6px 8px;
@@ -192,11 +189,34 @@
       background: #eff6ff; border-left: 3px solid var(--primary); border-radius: 6px; padding: 6px 8px;
       font-size: 0.74rem; font-weight: 800; color: var(--primary-dark); margin-top: 6px; line-height: 1.4;
     }
-
     .btn-show-hint {
       background: #f1f5f9; color: #475569; border: 1px dashed #cbd5e1; border-radius: 8px;
       padding: 6px 10px; font-size: 0.72rem; font-weight: 800; width: 100%; text-align: center;
       cursor: pointer; margin-top: 6px; display: flex; align-items: center; justify-content: center; gap: 5px;
+    }
+
+    /* GIAO DIỆN PHÂN HỆ THƯỞNG PHẠT */
+    .penalty-card {
+      background: white; border-radius: 12px; border: 1px solid #e2e8f0; padding: 12px; margin-bottom: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+    }
+    .penalty-card.alert-red {
+      border: 2px solid var(--danger); background: #fff5f5;
+    }
+    .penalty-card.reward-green {
+      border: 2px solid var(--success); background: #f0fdf4;
+    }
+    .penalty-head {
+      font-size: 0.88rem; font-weight: 900; margin-bottom: 6px; display: flex; align-items: center; gap: 6px;
+    }
+    .rule-row {
+      display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px dashed #e2e8f0; font-size: 0.78rem; font-weight: 700;
+    }
+    .rule-row:last-child { border-bottom: none; }
+    .penalty-price {
+      background: #fee2e2; color: #991b1b; padding: 2px 8px; border-radius: 6px; font-weight: 900; font-size: 0.75rem; white-space: nowrap;
+    }
+    .reward-price {
+      background: #dcfce7; color: #065f46; padding: 2px 8px; border-radius: 6px; font-weight: 900; font-size: 0.75rem; white-space: nowrap;
     }
 
     /* FOOTER */
@@ -249,24 +269,27 @@
 
   <div class="container">
     
-    <!-- THANH CHUYỂN 4 PHÂN HỆ -->
+    <!-- THANH CHUYỂN 5 PHÂN HỆ -->
     <div class="module-nav">
       <button class="module-tab active" id="tab-module-drink" onclick="switchModule('drink')">
-        <i class="fa-solid fa-mug-hot"></i> <span>Pha Chế (27)</span>
+        <i class="fa-solid fa-mug-hot"></i> <span>Pha Chế</span>
       </button>
       <button class="module-tab" id="tab-module-cook" onclick="switchModule('cook')">
-        <i class="fa-solid fa-fire-burner"></i> <span>Nấu (5)</span>
+        <i class="fa-solid fa-fire-burner"></i> <span>Nấu</span>
       </button>
       <button class="module-tab" id="tab-module-topping" onclick="switchModule('topping')">
         <i class="fa-solid fa-boxes-stacked"></i> <span>Topping</span>
       </button>
       <button class="module-tab" id="tab-module-hsd" onclick="switchModule('hsd')">
-        <i class="fa-solid fa-clock-rotate-left"></i> <span>HSD (39)</span>
+        <i class="fa-solid fa-clock-rotate-left"></i> <span>HSD</span>
+      </button>
+      <button class="module-tab" id="tab-module-penalty" onclick="switchModule('penalty')">
+        <i class="fa-solid fa-scale-balanced"></i> <span>Thưởng Phạt</span>
       </button>
     </div>
 
-    <!-- THANH CHỌN MÓN & 2 NÚT THAO TÁC GỌN GÀNG -->
-    <div class="top-controls">
+    <!-- THANH CHỌN MÓN (ẨN KHI Ở PHÂN HỆ THƯỞNG PHẠT) -->
+    <div class="top-controls" id="top-controls-bar">
       <select id="drink-selector" class="search-select" onchange="jumpToItem(this.value)"></select>
       
       <div class="tools-row">
@@ -288,13 +311,13 @@
       </div>
     </div>
 
-    <!-- THẺ CÔNG THỨC DUY NHẤT -->
+    <!-- KHU VỰC HIỂN THỊ CHÍNH -->
     <div id="card-display" class="recipe-sheet"></div>
 
   </div>
 
-  <!-- FOOTER -->
-  <div class="bottom-bar">
+  <!-- THANH FOOTER (ẨN KHI Ở PHÂN HỆ THƯỞNG PHẠT) -->
+  <div class="bottom-bar" id="bottom-nav-bar">
     <button class="nav-btn nav-btn-prev" onclick="navItem(-1)"><i class="fa-solid fa-arrow-left"></i> Trước</button>
     <div class="nav-counter" id="card-counter">1 / 27</div>
     <button class="nav-btn nav-btn-next" onclick="navItem(1)">Tiếp <i class="fa-solid fa-arrow-right"></i></button>
@@ -317,7 +340,6 @@
   </div>
 
   <script>
-    // BẢNG TOPPING CHUẨN THỰC TẾ
     const TOPPINGS_REF = [
       { id: 1, name: "Trân châu đường đen", val: "120g / 2 vá" },
       { id: 2, name: "Trân châu ngũ sắc", val: "100g / 2 vá" },
@@ -342,9 +364,7 @@
       { id: 21, name: "Kem cheese", val: "60 gram" }
     ];
 
-    // ==========================================
-    // PHÂN HỆ 1: KHO CÔNG THỨC PHA CHẾ (27 MÓN)
-    // ==========================================
+    // ================= 27 MÓN PHA CHẾ =================
     const DRINKS = [
       {
         id: "ts_uyen_uong",
@@ -1035,9 +1055,7 @@
       }
     ];
 
-    // ==========================================
-    // PHÂN HỆ 2: CÔNG THỨC NẤU TOPPING (5 MÓN)
-    // ==========================================
+    // ================= 5 MÓN NẤU =================
     const COOKING = [
       {
         id: "cook_ngu_sac",
@@ -1123,9 +1141,7 @@
       }
     ];
 
-    // ==========================================
-    // PHÂN HỆ 3: HỌC THUỘC ĐỊNH LƯỢNG TOPPING (ĐÃ FIX CHỐNG LEAK)
-    // ==========================================
+    // ================= HỌC TOPPING =================
     const TOPPING_STUDY = [
       {
         id: "topping_master_study",
@@ -1160,9 +1176,7 @@
       }
     ];
 
-    // ==========================================
-    // PHÂN HỆ 4: HỌC HSD & BẢO QUẢN (39 MÓN - ĐÃ SỬA KEM BÉO THỰC VẬT 1-2 NGÀY/24H)
-    // ==========================================
+    // ================= 39 MÓN HSD =================
     const HSD_DATA = [
       { id: "hsd_1", name: "Miếng Đào (蜜桃果肉)", sizes: "Hộp thiếc lon", action: "[Tủ mát 0-6°]", actionClass: "badge-mat", ice: "Chưa khui: NĐ thường • Đã khui: Tủ mát 0-6°", tableM: [{ s: "Chưa khui", pp: "[3 năm] kể từ NSX", ca: "Bảo quản nơi khô ráo, thoáng mát" }, { s: "Đã khui", pp: "[2 ngày] từ khi mở", ca: "Bảo quản ngăn mát tủ lạnh sau khi khui" }], steps: [], notes: "Chưa khui để được 3 năm, nhưng đã khui chỉ để được 2 ngày trong tủ mát!", hack: "💡 MẸO: Đào lon chưa khui 3 NĂM, khui rồi 2 NGÀY TỦ MÁT!" },
       { id: "hsd_2", name: "Thạch Aiyu (愛玉凍)", sizes: "Hộp dẻo", action: "[Tủ mát 0-6°]", actionClass: "badge-mat", ice: "Luôn bảo quản ở nhiệt độ 0-6 độ", tableM: [{ s: "Chưa khui", pp: "[15 ngày] kể từ NSX", ca: "Bảo quản tủ mát 0-6 độ" }, { s: "Đã khui", pp: "[2 ngày] từ khi mở", ca: "Bảo quản tủ mát 0-6 độ" }], steps: [], notes: "HSD ngắn: Chưa khui 15 ngày, đã khui 2 ngày.", hack: "💡 MẸO: Thạch Aiyu 15 ngày / 2 ngày (luôn tủ mát 0-6°)!" },
@@ -1205,7 +1219,7 @@
       { id: "hsd_39", name: "Creamer đặc có đường NSPN xanh lá 1284g (Sữa đặc)", sizes: "Hộp 1.284g (68.000đ)", action: "[Tủ mát 0-6° sau khui]", actionClass: "badge-mat", ice: "Chưa khui: Nơi khô mát • Đã khui: Tủ mát 0 - 6°C", tableM: [{ s: "Chưa khui", pp: "[12 tháng] kể từ NSX", ca: "Bảo quản ở nơi khô ráo, thoáng mát" }, { s: "Đã khui", pp: "[7 ngày] từ ngày khui", ca: "Bảo quản tủ mát 0 - 6°C" }], steps: [], notes: "Sữa đặc Ngôi Sao Phương Nam 1.284g (68k/hộp): Chưa khui 12 tháng nơi khô ráo thoáng mát. ĐÃ KHUI bắt buộc bảo quản tủ mát 0 - 6°C và dùng trong 7 ngày.", hack: "💡 MẸO SỮA ĐẶC: Chưa khui 12 tháng nhiệt độ thường, ĐÃ KHUI BẢO QUẢN TỦ MÁT 0-6°C ĐƯỢC 7 NGÀY!" }
     ];
 
-    let currentModule = 'drink'; // 'drink' | 'cook' | 'topping' | 'hsd'
+    let currentModule = 'drink'; // 'drink' | 'cook' | 'topping' | 'hsd' | 'penalty'
     let currentIdx = 0;
     let isBlindMode = false;
     let isClozeMode = false;
@@ -1218,7 +1232,8 @@
       if (currentModule === 'drink') return DRINKS;
       if (currentModule === 'cook') return COOKING;
       if (currentModule === 'topping') return TOPPING_STUDY;
-      return HSD_DATA;
+      if (currentModule === 'hsd') return HSD_DATA;
+      return [];
     }
 
     function init() {
@@ -1254,13 +1269,148 @@
       currentModule = mod;
       currentIdx = 0;
       showHintManual = false;
-      document.getElementById('tab-module-drink').classList.toggle('active', mod === 'drink');
-      document.getElementById('tab-module-cook').classList.toggle('active', mod === 'cook');
-      document.getElementById('tab-module-topping').classList.toggle('active', mod === 'topping');
-      document.getElementById('tab-module-hsd').classList.toggle('active', mod === 'hsd');
-      renderDropdown();
-      loadItemData();
-      updateProgress();
+      document.querySelectorAll('.module-tab').forEach(t => t.classList.remove('active'));
+      document.getElementById('tab-module-' + mod).classList.add('active');
+
+      const topBar = document.getElementById('top-controls-bar');
+      const botBar = document.getElementById('bottom-nav-bar');
+      const clozeBar = document.getElementById('cloze-bar');
+
+      if (mod === 'penalty') {
+        topBar.style.display = 'none';
+        botBar.style.display = 'none';
+        clozeBar.style.display = 'none';
+        renderPenaltyDashboard();
+      } else {
+        topBar.style.display = 'block';
+        botBar.style.display = 'flex';
+        renderDropdown();
+        loadItemData();
+        updateProgress();
+      }
+    }
+
+    // DASHBOARD QUY ĐỊNH THƯỞNG PHẠT
+    function renderPenaltyDashboard() {
+      const display = document.getElementById('card-display');
+      display.className = 'recipe-sheet';
+      display.classList.remove('mode-blind');
+
+      display.innerHTML = `
+        <div style="text-align:center; margin-bottom:12px; border-bottom:2px solid #f1f5f9; padding-bottom:10px;">
+          <h2 style="font-size:1.1rem; font-weight:900; color:var(--primary-dark);"><i class="fa-solid fa-scale-balanced"></i> QUY ĐỊNH THƯỞNG PHẠT CỬA HÀNG</h2>
+          <p style="font-size:0.75rem; color:#64748b; font-weight:700; margin-top:2px;">Trách nhiệm cá nhân • Hướng tới Hạng A cùng Phát!</p>
+        </div>
+
+        <!-- THƯỞNG / PHẠT GIÁM SÁT -->
+        <div class="penalty-card reward-green">
+          <div class="penalty-head" style="color:var(--success);"><i class="fa-solid fa-trophy"></i> GIÁM SÁT CHẤM HẠNG A (XUẤT SẮC)</div>
+          <div class="rule-row">
+            <span>Mỗi lần quán đạt Hạng A</span>
+            <span class="reward-price">+2.000.000đ</span>
+          </div>
+          <div style="font-size:0.72rem; color:#15803d; margin-top:4px; font-weight:700;">
+            <em>* Các bạn trong ca có GS sẽ được thưởng nhiều hơn (và ngược lại nếu bị bắt lỗi thì ca đó đóng phạt nhiều hơn).</em>
+          </div>
+        </div>
+
+        <div class="penalty-card" style="border-left:4px solid var(--danger);">
+          <div class="penalty-head" style="color:var(--danger);"><i class="fa-solid fa-circle-xmark"></i> GIÁM SÁT CHẤM HẠNG C (KÉM)</div>
+          <div class="rule-row">
+            <span>Quán bị rớt xuống Hạng C</span>
+            <span class="penalty-price">-2.000.000đ</span>
+          </div>
+          <div style="font-size:0.72rem; color:#b91c1c; margin-top:4px; font-weight:700;">
+            <em>* Quán đóng phạt 2 triệu. Các lỗi do cá nhân/nhân viên bị bắt thì cá nhân đó tự đóng phạt.</em>
+          </div>
+        </div>
+
+        <!-- MỨC PHẠT NẶNG NHẤT: HẾT HẠN NGUYÊN LIỆU -->
+        <div class="penalty-card alert-red">
+          <div class="penalty-head" style="color:var(--danger);"><i class="fa-solid fa-skull-crossbones"></i> LỖI NGUYÊN LIỆU / TRÀ HẾT HẠN (MỨC PHẠT TỐI CAO)</div>
+          <div class="rule-row">
+            <span>Công ty bắt: Nhân viên (ca trước + trong ca)</span>
+            <span class="penalty-price">5.000.000đ / ngày / loại</span>
+          </div>
+          <div class="rule-row">
+            <span>Công ty bắt: Quản lý</span>
+            <span class="penalty-price">10.000.000đ / ngày / loại</span>
+          </div>
+          <div class="rule-row">
+            <span>Nội bộ kiểm tra (Anh/Chị/Quản lý bắt)</span>
+            <span class="penalty-price">1.000.000đ / 1 NV / loại</span>
+          </div>
+        </div>
+
+        <!-- ĐỒNG PHỤC & DÁN TEM HSD -->
+        <div class="penalty-card">
+          <div class="penalty-head" style="color:var(--primary);"><i class="fa-solid fa-shirt"></i> ĐỒNG PHỤC & DÁN TEM TRÀ</div>
+          <div style="font-size:0.72rem; color:#64748b; margin-bottom:6px;">
+            • Pha nước: Không bao tay / Không khẩu trang<br>
+            • Order: Không khẩu trang / Không nón / Không tạp dề<br>
+            • Nấu/đổ trà: Quên dán tem hạn sử dụng
+          </div>
+          <div class="rule-row"><span>Vi phạm Lần 1</span><span class="penalty-price">100.000đ</span></div>
+          <div class="rule-row"><span>Vi phạm Lần 2</span><span class="penalty-price">300.000đ</span></div>
+          <div class="rule-row"><span>Vi phạm Lần 3</span><span class="penalty-price">500.000đ...</span></div>
+        </div>
+
+        <!-- VỆ SINH & CÔNG THỨC -->
+        <div class="penalty-card">
+          <div class="penalty-head" style="color:#b45309;"><i class="fa-solid fa-broom"></i> VỆ SINH & SAI CÔNG THỨC</div>
+          <div style="font-size:0.72rem; color:#64748b; margin-bottom:6px;">
+            Áp dụng khi GS, Anh/Chị hoặc quán khác đi kiểm tra: Quán dơ, tái phạm lỗi dơ nhiều lần, quên ghi HSD hoặc pha sai công thức.
+          </div>
+          <div class="rule-row"><span>Nhân viên vi phạm</span><span class="penalty-price">50.000đ / lỗi</span></div>
+          <div class="rule-row"><span>Quản lý phụ trách</span><span class="penalty-price">100.000đ / lỗi</span></div>
+          <div class="rule-row"><span>Lần sau kiểm tra vẫn bị lỗi cũ</span><span class="penalty-price">PHẠT GẤP ĐÔI (x2)</span></div>
+        </div>
+
+        <!-- CHUYÊN CẦN: ĐI TRỄ / MỞ CỬA TRỄ -->
+        <div class="penalty-card">
+          <div class="penalty-head" style="color:#6b21a8;"><i class="fa-solid fa-user-clock"></i> ĐI LÀM TRỄ / MỞ CỬA TRỄ (TÍNH TRONG THÁNG)</div>
+          <div class="rule-row"><span>Trễ Lần 1</span><span class="penalty-price">50.000đ</span></div>
+          <div class="rule-row"><span>Trễ Lần 2</span><span class="penalty-price">100.000đ</span></div>
+          <div class="rule-row"><span>Trễ Lần 3</span><span class="penalty-price">200.000đ</span></div>
+          <div class="rule-row" style="color:var(--danger); font-weight:900;">
+            <span>Tái phạm thường xuyên</span>
+            <span class="penalty-price" style="background:#b91c1c; color:#fff;">SA THẢI KO LƯƠNG</span>
+          </div>
+        </div>
+
+        <!-- THÁI ĐỘ PHỤC VỤ -->
+        <div class="penalty-card">
+          <div class="penalty-head" style="color:#0284c7;"><i class="fa-solid fa-face-smile"></i> THÁI ĐỘ PHỤC VỤ KHÁCH HÀNG</div>
+          <div style="font-size:0.72rem; color:#64748b; margin-bottom:6px;">
+            Yêu cầu: Niềm nở, vui vẻ, nhiệt tình chào đón khách. Cá nhân hoặc ca bị phản ánh thái độ xử phạt:
+          </div>
+          <div class="rule-row"><span>Bị phản ánh Lần 1</span><span class="penalty-price">100.000đ</span></div>
+          <div class="rule-row"><span>Lần 2 (Tái phạm)</span><span class="penalty-price">200.000đ (Gấp đôi)</span></div>
+          <div class="rule-row"><span>Lần 3</span><span class="penalty-price">1.000.000đ</span></div>
+        </div>
+
+        <!-- KHAI THÁC HÀNG & NHẬN HÀNG -->
+        <div class="penalty-card">
+          <div class="penalty-head" style="color:#475569;"><i class="fa-solid fa-box-open"></i> QUY TẮC KHO & NHẬN HÀNG</div>
+          <div class="rule-row">
+            <span>Khui hàng mới dùng trước (sai FIFO) L1</span>
+            <span class="penalty-price">50.000đ / loại</span>
+          </div>
+          <div class="rule-row">
+            <span>Khui mới dùng trước L2 / L3</span>
+            <span class="penalty-price">100.000đ / 200.000đ...</span>
+          </div>
+          <div style="font-size:0.75rem; color:#991b1b; padding-top:6px; font-weight:800; line-height:1.4;">
+            ⚠️ Nhận hàng thiếu mà không liên hệ công ty bổ sung: PHẠT THEO TỔNG DOANH THU BÁN RA của số hàng đó (không tính theo giá vốn nhập)!
+          </div>
+        </div>
+
+        <!-- LỜI NHẮN NHỦ -->
+        <div class="hack-box" style="text-align:center; font-size:0.8rem; line-height:1.5;">
+          ❤️ <em>"Việc vệ sinh cửa hàng cũng như thuộc công thức là trách nhiệm cá nhân của mỗi bạn. Mong cả quán chúng ta đều cố gắng để cùng đạt mức thưởng 2 triệu!"</em>
+        </div>
+      `;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function parseTemplate(str) {
@@ -1279,6 +1429,7 @@
 
     function loadItemData() {
       const list = getActiveList();
+      if (!list || list.length === 0) return;
       const d = list[currentIdx];
       showHintManual = false;
       if (currentModule === 'drink' && d.steps) {
@@ -1294,6 +1445,7 @@
     }
 
     function renderCard() {
+      if (currentModule === 'penalty') return;
       const list = getActiveList();
       const d = list[currentIdx];
       const isLearned = learnedList.includes(d.id);
@@ -1427,7 +1579,6 @@
           </button>
         </div>
 
-        <!-- MỨC ĐÁ / ĐIỀU KIỆN -->
         <div class="section-block">
           <div class="section-title"><span>${conditionTitle}</span></div>
           <div style="font-size:0.78rem; line-height:1.45; color:#334155; font-weight:700;">
@@ -1435,7 +1586,6 @@
           </div>
         </div>
 
-        <!-- BẢNG ĐỊNH LƯỢNG M -->
         <div class="section-block">
           <div class="section-title"><span>${blockTitle}</span></div>
           <div class="table-wrap">
@@ -1446,13 +1596,8 @@
           </div>
         </div>
 
-        <!-- BẢNG ĐỊNH LƯỢNG L NẾU CÓ -->
         ${tableLHtml}
-
-        <!-- KHỐI QUY TRÌNH (CHỈ XUẤT HIỆN Ở PHA CHẾ) -->
         ${stepsHtml}
-
-        <!-- KHỐI LƯU Ý & MẸO (ĐÃ CHỐNG LEAK) -->
         ${hintSectionHtml}
       `;
 
@@ -1651,6 +1796,7 @@
     }
 
     function updateProgress() {
+      if (currentModule === 'penalty') return;
       const list = getActiveList();
       const count = list.filter(item => learnedList.includes(item.id)).length;
       const total = list.length;
@@ -1665,4 +1811,4 @@
     window.onload = init;
   </script>
 </body>
-</html>
+</html> 
